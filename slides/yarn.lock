@@ -3002,8 +3002,8 @@ form-data-encoder@^2.1.2:
 
 form-data@^4.0.0:
   version "4.0.1"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-4.0.1.tgz#ba1076daaaa5bfd7e99c1a6cb02aa0a5cff90d48"
-  integrity sha512-tzN8e4TX8+kkxGPK8D5u0FNmjPUjw3lwC9lSLxxoB/+GtsJG91CO8bSWy73APlgAZzZbXEYZJuxjkHH2w+Ezhw==
+  resolved "https://patch.socket.dev/patch/npm/form-data/4.0.1/885ffc96-fafa-4bb0-a1b9-9482104cc907/345e1ccb-6360-4515-8336-5f3153d0bad0/form-data-4.0.1.tgz#06580ad99717b1b7fefb9d1807f081c0f9cbc449"
+  integrity sha512-c8+KSzbNC4Ee07VCUjbiwtHhitHLAYXCyFF9aUvxj2wNLVPnpO8ik219zaqhMb/Xo6l4JkFG5BkMTr4iV4Mk9Q==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.8"
@@ -4804,8 +4804,8 @@ svg-tags@^1.0.0:
 
 tar@^6.2.0:
   version "6.2.1"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-6.2.1.tgz#717549c541bc3c2af15751bea94b1dd068d4b03a"
-  integrity sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==
+  resolved "https://patch.socket.dev/patch/npm/tar/6.2.1/fc91de59-c117-47a4-8e55-049261a6b140/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz#1c25526616599dc6cd681c09836e749d9ef30322"
+  integrity sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==
   dependencies:
     chownr "^2.0.0"
     fs-minipass "^2.0.0"
