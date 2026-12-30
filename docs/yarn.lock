@@ -2432,8 +2432,8 @@ fast-uri@^3.0.1:
 
 fast-xml-parser@^4.5.0:
   version "4.5.1"
-  resolved "https://registry.yarnpkg.com/fast-xml-parser/-/fast-xml-parser-4.5.1.tgz#a7e665ff79b7919100a5202f23984b6150f9b31e"
-  integrity sha512-y655CeyUQ+jj7KBbYMc4FG01V8ZQqjN+gDYGJ50RtfsUB8iG9AmwmwoAgeKLJdmueKKMrH1RJ7yXHTSoczdv5w==
+  resolved "https://patch.socket.dev/patch/npm/fast-xml-parser/4.5.1/3d33296a-063a-420a-906a-bbc03357e415/54e21454-15a9-4a32-a00c-66e099d317ae/fast-xml-parser-4.5.1.tgz#1c01036e021c2524baee70f87aed867b307fd8c6"
+  integrity sha512-L/my/XjOe9oFwU+jCtjnzCUmpSQz3FtrFR1HVpfj2aNzkKEvOOQVlR40dhWCTaYm+K9SkVeHlajTK3xeDdduFg==
   dependencies:
     strnum "^1.0.5"
 
